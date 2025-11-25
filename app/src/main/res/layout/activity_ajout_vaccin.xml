@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ajouter un Vaccin"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"/>
+        <EditText
+            android:id="@+id/editNomVaccin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nom du vaccin"
+            android:layout_marginTop="20dp"/>
+        <EditText
+            android:id="@+id/editNbMust"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre de doses nécessaires"
+            android:inputType="number"
+            android:layout_marginTop="15dp"/>
+        <EditText
+            android:id="@+id/editNbFoisVacc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre de doses reçues"
+            android:inputType="number"
+            android:layout_marginTop="15dp"/>
+
+
+        <EditText
+            android:id="@+id/editEtat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="État (à jour / retard)"
+            android:layout_marginTop="15dp"/>
+        <EditText
+            android:id="@+id/editDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date (YYYY-MM-DD)"
+            android:focusable="false"
+            android:layout_marginTop="15dp"/>
+        <Button
+            android:id="@+id/btnAjouterVaccin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ajouter"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
